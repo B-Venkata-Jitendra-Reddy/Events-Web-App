@@ -9,7 +9,7 @@ const characters = [
   { src: '/images/Jason_and_Lucia_Beach_phone.webp', name: 'THE CITY',    position: '50% 25%' },
   { src: '/images/Brian_Heder_phone.webp',         name: 'THE LEGENDS',   position: '50% 30%' },
   { src: '/images/Raul_Bautista_phone.webp',       name: 'THE STREETS',   position: '50% 25%' },
-  { src: '/images/Jason_and_Lucia_01_phone.webp',  name: 'THE NIGHT',     position: '50% 25%' }
+  { src: '/images/Jason_and_Lucia_01_phone.webp',  name: 'THE DAY',     position: '50% 25%' }
 ]
 
 const isTouchDevice = () =>
@@ -406,7 +406,7 @@ export default function Intro ({ onComplete }) {
             <div className="headlight headlight-left" />
             <div className="headlight headlight-right" />
           </div>
-          <div className="car-caption">THE NIGHT IS JUST BEGINNING</div>
+          <div className="car-caption">THE DAY IS JUST BEGINNING</div>
         </div>
       </div>
 
@@ -440,7 +440,7 @@ export default function Intro ({ onComplete }) {
           AAGAMANA
           <span>2K26</span>
         </h1>
-        <p className="intro-subtitle">THE CITY IS YOURS. THE NIGHT IS OURS.</p>
+        <p className="intro-subtitle">THE CITY IS YOURS. THE DAY IS OURS.</p>
         <p className="intro-date">29 DECEMBER 2026 · BENGALURU</p>
         <button className="intro-continue" onClick={enter}>
           ENTER THE EXPERIENCE ↗
